@@ -46,10 +46,10 @@ pnpm setup:github
 It needs the GitHub CLI (`gh`) logged in with access to the repo. It creates:
 
 - the `role: designer`, `role: developer` and `role: both` labels
-- milestones **M0 · Foundations** to **M5 · Final** (no due dates, so set them
-  for your project)
-- one issue per task, with M0 and M1 grouped into Week 0 and Day 0–4 parent
-  issues with sub-issues
+- milestones **M0 · Foundations** to **M4 · Technical documentation** (no due
+  dates, so set them for your project: the Process Health card needs them)
+- one issue per task: M0 grouped into Week 0 and Day 0 parent issues, M1 into
+  Day 1–5, and M2–M4 into one Week parent each, with the tasks as sub-issues
 
 The tasks live in `scripts/github-setup/mvv-milestones.json`. Edit that file to
 change them. The script is safe to re-run because it updates existing

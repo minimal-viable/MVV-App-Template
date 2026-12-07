@@ -541,13 +541,6 @@
           ]
         }
       ]
-    },
-    {
-      "code": "M5",
-      "name": "Final",
-      "timeframe": "Week 5",
-      "description": "SOW discussion with the client.",
-      "issues": []
     }
   ]
 }

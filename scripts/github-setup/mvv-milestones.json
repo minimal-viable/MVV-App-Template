@@ -1,0 +1,553 @@
+{
+  "labels": [
+    {
+      "name": "role: designer",
+      "color": "d876e3",
+      "description": "Owned by the designer"
+    },
+    {
+      "name": "role: developer",
+      "color": "1d76db",
+      "description": "Owned by the developer"
+    },
+    {
+      "name": "role: both",
+      "color": "0e8a16",
+      "description": "Owned by the designer and developer together"
+    }
+  ],
+  "milestones": [
+    {
+      "code": "M0",
+      "name": "Foundations",
+      "timeframe": "Week 0 + Day 0",
+      "description": "Sales call capture, pre-work, repo/Vercel/AI SDK setup, branded components, hackathon briefing.",
+      "issues": [
+        {
+          "id": "M0.1",
+          "title": "Week 0: Sales handover",
+          "role": "both",
+          "ac": [
+            "All Week 0 sub-issues are closed"
+          ],
+          "subIssues": [
+            {
+              "id": "M0.1.1",
+              "title": "Milestone due dates set in GitHub for the cloned repo",
+              "role": "both",
+              "ac": [
+                "Each milestone (M0 to M4) in the new MVV project's cloned repo has a due date set in GitHub",
+                "The due dates match the client's MVV schedule"
+              ]
+            },
+            {
+              "id": "M0.1.2",
+              "title": "Sales call transcribed and recorded",
+              "role": "both",
+              "ac": [
+                "Sales call recording and transcript are saved where the team can access them"
+              ]
+            },
+            {
+              "id": "M0.1.3",
+              "title": "Excalidraw board exported",
+              "role": "designer",
+              "ac": [
+                "Excalidraw board export is shared with the team"
+              ]
+            },
+            {
+              "id": "M0.1.4",
+              "title": "Weeks 1–4 client meetings booked in",
+              "role": "both",
+              "ac": [
+                "All client meetings for Weeks 1 to 4 are in the client's and team's calendars"
+              ]
+            },
+            {
+              "id": "M0.1.5",
+              "title": "Pre-MVV Claude interview questionnaire sent to the client",
+              "role": "both",
+              "ac": [
+                "Questionnaire is sent via a Basecamp announcement and by email"
+              ]
+            },
+            {
+              "id": "M0.1.6",
+              "title": "User research participants requested for Week 3",
+              "role": "both",
+              "ac": [
+                "Client has been asked for user research participants for Week 3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "M0.2",
+          "title": "Day 0: Project set-up",
+          "role": "both",
+          "ac": [
+            "All Day 0 sub-issues are closed"
+          ],
+          "subIssues": [
+            {
+              "id": "M0.2.1",
+              "title": "Scaffold app cloned from GitHub, renamed and set up correctly",
+              "role": "developer",
+              "ac": [
+                "Project repo is created from the MVV App Template, renamed, and runs locally"
+              ]
+            },
+            {
+              "id": "M0.2.2",
+              "title": "FigJam template duplicated",
+              "role": "designer",
+              "ac": [
+                "A copy of the FigJam workshop template exists for this project"
+              ]
+            },
+            {
+              "id": "M0.2.3",
+              "title": "Review client inputs",
+              "role": "both",
+              "ac": [
+                "Individually, each MVL team member has reviewed any context sent over by the client",
+                "Both team members have pre-filled the Pre-work section of the FigJam workshop board with their notes from the client's context"
+              ]
+            },
+            {
+              "id": "M0.2.4",
+              "title": "Vercel link set up for the MVV project app",
+              "role": "developer",
+              "ac": [
+                "App deploys to a Vercel URL the team can open"
+              ]
+            },
+            {
+              "id": "M0.2.5",
+              "title": "Branded component guide set up",
+              "role": "designer",
+              "ac": [
+                "Component guide uses the client's brand colours, type and logo"
+              ]
+            },
+            {
+              "id": "M0.2.6",
+              "title": "Branded components implemented in the MVV app",
+              "role": "designer",
+              "ac": [
+                "App components use the client's brand tokens"
+              ]
+            },
+            {
+              "id": "M0.2.7",
+              "title": "Vercel AI SDK, OpenRouter and OpenRouter .env key implemented",
+              "role": "developer",
+              "ac": [
+                "A test AI call through OpenRouter returns a response in the app",
+                "The OpenRouter key is set in .env.local and Vercel, and is not committed"
+              ]
+            },
+            {
+              "id": "M0.2.8",
+              "title": "Announcement created on Basecamp",
+              "role": "both",
+              "ac": [
+                "Kick-off announcement is posted on the project's Basecamp"
+              ]
+            },
+            {
+              "id": "M0.2.9",
+              "title": "MVV briefing and context meeting held",
+              "role": "both",
+              "ac": [
+                "Designer and developer meet the day before the workshop, after both have reviewed the client context",
+                "They ideate together and add questions for the client to the FigJam workshop board",
+                "They review the notes each other has added to the board"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "M1",
+      "name": "Hackathon",
+      "timeframe": "Days 1–5",
+      "description": "Workshop, define and plan, daily build + EOD updates, polish, reflections and the Week 1 presentation.",
+      "issues": [
+        {
+          "id": "M1.1",
+          "title": "Day 1: Discovery",
+          "role": "both",
+          "ac": [
+            "All Day 1 sub-issues are closed"
+          ],
+          "subIssues": [
+            {
+              "id": "M1.1.1",
+              "title": "Workshop held",
+              "role": "both",
+              "ac": [
+                "Client workshop is held and key flows are captured on the FigJam board"
+              ]
+            },
+            {
+              "id": "M1.1.2",
+              "title": "EOD update",
+              "role": "both",
+              "ac": [
+                "Day 1 end-of-day update is given to the client"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "M1.2",
+          "title": "Day 2: Define & Build",
+          "role": "both",
+          "ac": [
+            "All Day 2 sub-issues are closed"
+          ],
+          "subIssues": [
+            {
+              "id": "M1.2.1",
+              "title": "Define, finalise and plan of action",
+              "role": "both",
+              "ac": [
+                "The team has reviewed the workshop notes from Day 1",
+                "4 WOW moment flows are finalised to build out",
+                "A lightning demo session is carried out"
+              ]
+            },
+            {
+              "id": "M1.2.2",
+              "title": "App build starts",
+              "role": "both",
+              "ac": [
+                "Designer and developer have both started the app build",
+                "Day 2 build progress is pushed and live on the Vercel link"
+              ]
+            },
+            {
+              "id": "M1.2.3",
+              "title": "EOD internal wrap-up and Basecamp announcement",
+              "role": "both",
+              "ac": [
+                "End-of-day wrap-up is held with the internal team",
+                "A Basecamp announcement is posted with the Day 2 update"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "M1.3",
+          "title": "Day 3: Build",
+          "role": "both",
+          "ac": [
+            "All Day 3 sub-issues are closed"
+          ],
+          "subIssues": [
+            {
+              "id": "M1.3.1",
+              "title": "Internal plan of action held",
+              "role": "both",
+              "ac": [
+                "Internal plan of action is held for Day 3"
+              ]
+            },
+            {
+              "id": "M1.3.2",
+              "title": "App build continues",
+              "role": "both",
+              "ac": [
+                "Designer and developer have both continued the app build",
+                "Day 3 build progress is pushed and live on the Vercel link"
+              ]
+            },
+            {
+              "id": "M1.3.3",
+              "title": "EOD internal wrap-up and Basecamp announcement",
+              "role": "both",
+              "ac": [
+                "End-of-day wrap-up is held with the internal team",
+                "A Basecamp announcement is posted with the Day 3 update"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "M1.4",
+          "title": "Day 4: Build",
+          "role": "both",
+          "ac": [
+            "All Day 4 sub-issues are closed"
+          ],
+          "subIssues": [
+            {
+              "id": "M1.4.1",
+              "title": "Internal plan of action held",
+              "role": "both",
+              "ac": [
+                "Internal plan of action is held for Day 4"
+              ]
+            },
+            {
+              "id": "M1.4.2",
+              "title": "App build finished and polished",
+              "role": "both",
+              "ac": [
+                "All 4 WOW screens work end to end on the Vercel link",
+                "UI matches the branded component guide across all WOW screens"
+              ]
+            },
+            {
+              "id": "M1.4.3",
+              "title": "Feedback instructions created",
+              "role": "designer",
+              "ac": [
+                "Feedback instructions for the client are ready for the final presentation"
+              ]
+            },
+            {
+              "id": "M1.4.4",
+              "title": "EOD internal wrap-up and Basecamp announcement",
+              "role": "both",
+              "ac": [
+                "End-of-day wrap-up is held with the internal team",
+                "A Basecamp announcement is posted with the Day 4 update"
+              ]
+            },
+            {
+              "id": "M1.4.5",
+              "title": "Reflections shared with MVV Owner (Basecamp, email)",
+              "role": "both",
+              "ac": [
+                "Team reflections are sent to the MVV Owner on Basecamp or by email"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "M1.5",
+          "title": "Day 5: Week 1 presentation",
+          "role": "both",
+          "ac": [
+            "All Day 5 sub-issues are closed"
+          ],
+          "subIssues": [
+            {
+              "id": "M1.5.1",
+              "title": "Client presentation held",
+              "role": "both",
+              "ac": [
+                "Presentation is held with the client on Day 5"
+              ]
+            },
+            {
+              "id": "M1.5.2",
+              "title": "Post-presentation internal wrap-up held",
+              "role": "both",
+              "ac": [
+                "The MVL internal team holds a wrap-up after the client presentation",
+                "The end-of-day Basecamp announcement is drafted, including the feedback instructions"
+              ]
+            },
+            {
+              "id": "M1.5.3",
+              "title": "NPS link sent to the client for Week 1 feedback",
+              "role": "both",
+              "ac": [
+                "The NPS link is sent to the client after the Week 1 presentation, asking how they felt about the Week 1 workshop and the experience so far",
+                "The client's NPS response is logged as a comment on this issue",
+                "The issue is closed once the response is logged"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "M2",
+      "name": "Feedback",
+      "timeframe": "Week 2",
+      "description": "Client shares feedback, ad hoc feedback meetings, platform iteration and the testing plan.",
+      "issues": [
+        {
+          "id": "M2",
+          "title": "Week 2: Feedback",
+          "role": "both",
+          "ac": [
+            "All sub-issues are closed"
+          ],
+          "subIssues": [
+            {
+              "id": "M2.1",
+              "title": "Client shares feedback",
+              "role": "both",
+              "ac": [
+                "The client's feedback is received by the team",
+                "Format a) Basecamp chat, message/improvement/issue described with screenshot",
+                "Format b) Screen recording of them going through and raising issues"
+              ]
+            },
+            {
+              "id": "M2.2",
+              "title": "Ad hoc feedback meetings held, if needed",
+              "role": "both",
+              "ac": [
+                "Any ad hoc feedback meetings needed are held and follow-up actions are logged"
+              ]
+            },
+            {
+              "id": "M2.3",
+              "title": "Team iterates and refines the platform based on feedback",
+              "role": "both",
+              "ac": [
+                "The platform is updated to reflect the client's feedback and is live on the Vercel link"
+              ]
+            },
+            {
+              "id": "M2.4",
+              "title": "Testing plan created",
+              "role": "designer",
+              "ac": [
+                "A testing plan is created and ready to share"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "M3",
+      "name": "Testing",
+      "timeframe": "Week 3",
+      "description": "User research with 5 participants, findings synthesis and presentation, platform refinement, and the findings presentation with the client.",
+      "issues": [
+        {
+          "id": "M3",
+          "title": "Week 3: Testing",
+          "role": "both",
+          "ac": [
+            "All sub-issues are closed"
+          ],
+          "subIssues": [
+            {
+              "id": "M3.1",
+              "title": "5 user research participants booked in (Days 1–2)",
+              "role": "designer",
+              "ac": [
+                "5 participants are booked in for user research testing across Days 1 and 2"
+              ]
+            },
+            {
+              "id": "M3.2",
+              "title": "Findings synthesis and analysis (Day 3)",
+              "role": "designer",
+              "ac": [
+                "The 5 research call transcripts are synthesised",
+                "Findings presentation v1 is created"
+              ]
+            },
+            {
+              "id": "M3.3",
+              "title": "Internal plan of action call (Day 4)",
+              "role": "both",
+              "ac": [
+                "The findings presentation is presented to the MVL internal team",
+                "Tasks are delegated"
+              ]
+            },
+            {
+              "id": "M3.4",
+              "title": "Refinement based on research (Day 4)",
+              "role": "both",
+              "ac": [
+                "Platform updates based on the research findings are made and live on the Vercel link"
+              ]
+            },
+            {
+              "id": "M3.5",
+              "title": "Findings presentation v2 finalised (Day 5)",
+              "role": "designer",
+              "ac": [
+                "Findings presentation is finalised and client ready"
+              ]
+            },
+            {
+              "id": "M3.6",
+              "title": "Findings presentation held with the client (Day 5)",
+              "role": "both",
+              "ac": [
+                "Research findings and platform updates are presented to the client in one meeting"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "M4",
+      "name": "Technical documentation",
+      "timeframe": "Week 4",
+      "description": "Technical documentation and security review, internal review against the POC, and the client's launch sign-off.",
+      "issues": [
+        {
+          "id": "M4",
+          "title": "Week 4: Technical documentation",
+          "role": "both",
+          "ac": [
+            "All sub-issues are closed"
+          ],
+          "subIssues": [
+            {
+              "id": "M4.1",
+              "title": "Creation of technical documentation and security review",
+              "role": "developer",
+              "ac": [
+                "The scope of work and technical specification document are created",
+                "A security review is carried out"
+              ]
+            },
+            {
+              "id": "M4.2",
+              "title": "Technical documentation and POC platform review",
+              "role": "both",
+              "ac": [
+                "The MVL internal team reviews the technical documentation against the proof of concept design",
+                "The technical documentation is updated from the review"
+              ]
+            },
+            {
+              "id": "M4.3",
+              "title": "Launch sign-off",
+              "role": "both",
+              "ac": [
+                "The client and the MVL team go through the security audit and technical documentation",
+                "The client signs off the launch-ready MVV"
+              ]
+            },
+            {
+              "id": "M4.4",
+              "title": "NPS link sent to the client for overall MVV feedback",
+              "role": "both",
+              "ac": [
+                "The NPS link is sent to the client again, asking for their overall impression of the 4-week MVV process",
+                "The client's NPS response is logged as a comment on this issue",
+                "The issue is closed once the response is logged"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "M5",
+      "name": "Final",
+      "timeframe": "Week 5",
+      "description": "SOW discussion with the client.",
+      "issues": []
+    }
+  ]
+}
